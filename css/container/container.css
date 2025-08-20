@@ -1,0 +1,160 @@
+.container{
+    width: 1280px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.novbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.novbar-menus{
+    display: flex;
+    gap: 20px;
+    padding-right: 50px;
+    justify-content: space-around;
+    padding-top: 15px;
+}
+.novbar-a{
+    padding-right: 450px;
+    color: #FFFFFF;
+    font-size: 16px;
+    padding-top: 15px;
+}
+.novbar-rasm{
+    padding-left: 200px;
+    padding-top: 15px;
+}
+.novbar-rasm1{
+    gap: 30px;
+    padding-right: 50px;
+    padding-top: 15px;
+}
+a{
+    color: #8B8E99;
+}
+#hero{
+    padding-top: 100px;
+    background-color: #383638;
+}
+.cardlar-rasm{
+    width: 461;
+    height: 563px;
+    margin-left: 400px;
+    margin-top: -500px;
+    padding-left: 300px;
+}
+#cardlar-input{
+   margin-top: 50px;
+   width: 443px;
+   height: 60px;
+   margin-right: -180px;
+   border-radius: 15px;
+}
+#cardlar-inputt{
+  margin-top: 50px;
+  width: 112;
+  height: 45px;
+  border-radius: 9px;
+  background-color: #3858D6;
+  color: white;
+}
+#hero{
+  padding-bottom: 50px;
+  padding-top: 200px;
+}
+.cardlar-h{
+    padding-bottom: 50px;
+    font-size: 64px;
+    color: white;
+}
+.cardlar-p{
+    padding-bottom: 50px;
+    color: white;
+}
+.cont-cards{
+     display: flex;
+    padding-top: 50px;
+    justify-content: space-around;
+    padding-bottom: 50px;
+}
+.cont-card{
+    width: 354px;
+    height: 239px;
+    border-radius: 22px;
+    display: flex;
+}
+.card-pp{
+    padding-top: 70px;
+    font-size: 16px; 
+    padding-left: -50px;
+}
+.card-hh{
+    padding-top: 30px;
+    font-size: 36px;
+    padding-left: 0px;
+}
+.memo{
+    display: flex;
+justify-content: space-between;
+     gap: 100px;
+    padding-bottom: 100px;
+    padding-top: 80px;
+}
+.memo-card{
+    width: 334px;
+    height: 440px;
+    padding-top: 0px;
+}
+.memo-card h2{
+    padding-left: 50px;
+}
+.memo-card p{
+    padding-left: 100px;
+         padding-bottom: 10px;
+    padding-top: 10px;
+}
+s{
+    padding-left: 100px;
+}
+.memo-rasm{
+    padding-left: 80px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+}
+.o{
+     
+    padding-bottom: 20px;
+    padding-left: 600px;
+    padding-top: 20px;
+     
+}
+.samo{
+    padding-bottom: 80px;
+    padding-top: 80px;
+    display: flex;
+    justify-content: space-between;
+}
+.samo-h{
+  padding-left: 200px;
+  margin-top: -160px;
+  font-size: 24px;
+}
+.samo-p{
+    padding-left: 200px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    font-size: 16px;
+}
+.samo-ras{
+    padding-left: 200px;
+}
+.samo-card{
+    padding-left: 100px;
+    padding-right: 100px;
+    background-color: #F6F6F6;
+    border-radius: 22px;
+}
+.sam-rasm{
+    padding-left: 600px;
+}
